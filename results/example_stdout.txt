@@ -1,0 +1,19 @@
+         run  n_peaks  main_rt  main_area  purity_pct  total_impurities_pct  n_impurities_reported    plates  tailing  resolution_main  sst_pass  noise_sd
+sample_inj01        5    9.025    399.054      96.921                 3.079                      4 22281.359    1.069            1.741     False     0.054
+sample_inj02        5    9.029    400.289      96.924                 3.076                      4 22301.607    1.069            1.740     False     0.055
+sample_inj03        5    9.033    397.722      96.924                 3.076                      4 22321.566    1.069            1.742     False     0.054
+sample_inj04        5    9.037    401.676      96.920                 3.080                      4 22341.124    1.069            1.741     False     0.056
+sample_inj05        5    9.041    400.763      96.923                 3.077                      4 22360.984    1.069            1.742     False     0.056
+sample_inj06        5    9.045    399.650      96.923                 3.077                      4 22380.646    1.069            1.742     False     0.055
+
+Error vs ground truth (median |error| over 6 injections):
+       rt_err_s  area_err_pct  area_pct_err_abs  plates_err_pct  tailing_err
+peak                                                                        
+imp-A     0.008         0.048             0.000           0.277        0.004
+imp-B     0.016         0.027             0.000           0.415        0.013
+imp-C     0.002         0.044             0.001           0.073        0.000
+imp-D     0.186         0.212             0.001           1.274        0.017
+main      0.004         0.000             0.001           0.001        0.000
+
+main-peak area %RSD 0.35, RT %RSD 0.083; RT drift +0.239 s/injection (true +0.240)
+reports in /Users/liuhongrui/Projects/portfolio/hplc-peak-integration/reports

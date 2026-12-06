@@ -1,0 +1,33 @@
+shape,rs,method,n,detected_pct,median_abs_err_pct,median_signed_err_pct,fit_rejected_pct
+bi-gaussian tail,1.0,deconvolution,30,100.0,88.696,88.696,100.0
+bi-gaussian tail,1.0,drop,30,100.0,88.696,88.696,0.0
+bi-gaussian tail,1.25,deconvolution,30,100.0,0.403,0.403,100.0
+bi-gaussian tail,1.25,drop,30,100.0,0.403,0.403,0.0
+bi-gaussian tail,1.5,deconvolution,30,100.0,0.49,0.49,100.0
+bi-gaussian tail,1.5,drop,30,100.0,0.49,0.49,0.0
+bi-gaussian tail,2.0,deconvolution,30,100.0,0.051,0.035,0.0
+bi-gaussian tail,2.0,drop,30,100.0,0.051,0.035,0.0
+emg tau=sigma,1.0,deconvolution,30,100.0,0.05,-0.004,0.0
+emg tau=sigma,1.0,drop,30,100.0,197.949,197.949,0.0
+emg tau=sigma,1.25,deconvolution,30,100.0,0.037,-0.015,0.0
+emg tau=sigma,1.25,drop,30,100.0,7.753,7.753,0.0
+emg tau=sigma,1.5,deconvolution,30,100.0,0.048,-0.046,0.0
+emg tau=sigma,1.5,drop,30,100.0,6.218,6.218,0.0
+emg tau=sigma,2.0,deconvolution,30,100.0,0.043,-0.043,0.0
+emg tau=sigma,2.0,drop,30,100.0,1.521,1.521,0.0
+emg unequal tau,1.0,deconvolution,30,100.0,0.048,0.016,0.0
+emg unequal tau,1.0,drop,30,100.0,197.567,197.567,0.0
+emg unequal tau,1.25,deconvolution,30,100.0,0.034,-0.012,0.0
+emg unequal tau,1.25,drop,30,100.0,11.048,11.048,0.0
+emg unequal tau,1.5,deconvolution,30,100.0,0.026,-0.018,0.0
+emg unequal tau,1.5,drop,30,100.0,9.196,9.196,0.0
+emg unequal tau,2.0,deconvolution,30,100.0,0.029,-0.004,0.0
+emg unequal tau,2.0,drop,30,100.0,2.451,2.451,0.0
+gaussian,1.0,deconvolution,30,100.0,0.017,0.007,0.0
+gaussian,1.0,drop,30,100.0,15.578,-15.578,0.0
+gaussian,1.25,deconvolution,30,100.0,0.02,0.003,0.0
+gaussian,1.25,drop,30,100.0,2.301,-2.301,0.0
+gaussian,1.5,deconvolution,30,100.0,0.021,-0.012,0.0
+gaussian,1.5,drop,30,100.0,0.328,-0.328,0.0
+gaussian,2.0,deconvolution,30,100.0,0.036,0.0,0.0
+gaussian,2.0,drop,30,100.0,0.036,0.0,0.0

@@ -1,0 +1,961 @@
+shape,rs,method,rep,detected,minor_area_err_pct,model,fit_rejected
+gaussian,1,drop,0,True,-15.634,drop,False
+gaussian,1,deconvolution,0,True,-0.018261,fit-gaussian,False
+gaussian,1,drop,1,True,-13.338,drop,False
+gaussian,1,deconvolution,1,True,0.039382,fit-gaussian,False
+gaussian,1,drop,2,True,-13.406,drop,False
+gaussian,1,deconvolution,2,True,-0.062241,fit-gaussian,False
+gaussian,1,drop,3,True,-13.328,drop,False
+gaussian,1,deconvolution,3,True,0.036393,fit-gaussian,False
+gaussian,1,drop,4,True,-13.398,drop,False
+gaussian,1,deconvolution,4,True,-0.0020446,fit-gaussian,False
+gaussian,1,drop,5,True,-15.582,drop,False
+gaussian,1,deconvolution,5,True,0.0099243,fit-gaussian,False
+gaussian,1,drop,6,True,-15.578,drop,False
+gaussian,1,deconvolution,6,True,0.030299,fit-gaussian,False
+gaussian,1,drop,7,True,-15.535,drop,False
+gaussian,1,deconvolution,7,True,0.023988,fit-gaussian,False
+gaussian,1,drop,8,True,-13.352,drop,False
+gaussian,1,deconvolution,8,True,0.019804,fit-gaussian,False
+gaussian,1,drop,9,True,-13.35,drop,False
+gaussian,1,deconvolution,9,True,0.0077865,fit-gaussian,False
+gaussian,1,drop,10,True,-15.601,drop,False
+gaussian,1,deconvolution,10,True,-0.079287,fit-gaussian,False
+gaussian,1,drop,11,True,-15.609,drop,False
+gaussian,1,deconvolution,11,True,-0.0065935,fit-gaussian,False
+gaussian,1,drop,12,True,-15.602,drop,False
+gaussian,1,deconvolution,12,True,0.0068265,fit-gaussian,False
+gaussian,1,drop,13,True,-15.6,drop,False
+gaussian,1,deconvolution,13,True,0.016178,fit-gaussian,False
+gaussian,1,drop,14,True,-15.586,drop,False
+gaussian,1,deconvolution,14,True,0.030923,fit-gaussian,False
+gaussian,1,drop,15,True,-15.555,drop,False
+gaussian,1,deconvolution,15,True,0.010802,fit-gaussian,False
+gaussian,1,drop,16,True,-13.336,drop,False
+gaussian,1,deconvolution,16,True,0.026536,fit-gaussian,False
+gaussian,1,drop,17,True,-15.559,drop,False
+gaussian,1,deconvolution,17,True,0.013192,fit-gaussian,False
+gaussian,1,drop,18,True,-13.42,drop,False
+gaussian,1,deconvolution,18,True,-0.02034,fit-gaussian,False
+gaussian,1,drop,19,True,-15.57,drop,False
+gaussian,1,deconvolution,19,True,0.007081,fit-gaussian,False
+gaussian,1,drop,20,True,-15.623,drop,False
+gaussian,1,deconvolution,20,True,-0.050234,fit-gaussian,False
+gaussian,1,drop,21,True,-15.581,drop,False
+gaussian,1,deconvolution,21,True,0.043873,fit-gaussian,False
+gaussian,1,drop,22,True,-13.366,drop,False
+gaussian,1,deconvolution,22,True,-0.034769,fit-gaussian,False
+gaussian,1,drop,23,True,-15.634,drop,False
+gaussian,1,deconvolution,23,True,-0.0013591,fit-gaussian,False
+gaussian,1,drop,24,True,-15.629,drop,False
+gaussian,1,deconvolution,24,True,0.011343,fit-gaussian,False
+gaussian,1,drop,25,True,-15.578,drop,False
+gaussian,1,deconvolution,25,True,0.015227,fit-gaussian,False
+gaussian,1,drop,26,True,-15.591,drop,False
+gaussian,1,deconvolution,26,True,-0.0090866,fit-gaussian,False
+gaussian,1,drop,27,True,-15.697,drop,False
+gaussian,1,deconvolution,27,True,-0.076103,fit-gaussian,False
+gaussian,1,drop,28,True,-15.577,drop,False
+gaussian,1,deconvolution,28,True,-0.0061753,fit-gaussian,False
+gaussian,1,drop,29,True,-15.598,drop,False
+gaussian,1,deconvolution,29,True,0.0067087,fit-gaussian,False
+gaussian,1.25,drop,0,True,-2.3061,drop,False
+gaussian,1.25,deconvolution,0,True,-0.036086,fit-gaussian,False
+gaussian,1.25,drop,1,True,-2.2743,drop,False
+gaussian,1.25,deconvolution,1,True,0.020857,fit-gaussian,False
+gaussian,1.25,drop,2,True,-2.2727,drop,False
+gaussian,1.25,deconvolution,2,True,0.035211,fit-gaussian,False
+gaussian,1.25,drop,3,True,-2.3031,drop,False
+gaussian,1.25,deconvolution,3,True,-0.018642,fit-gaussian,False
+gaussian,1.25,drop,4,True,-2.251,drop,False
+gaussian,1.25,deconvolution,4,True,0.077105,fit-gaussian,False
+gaussian,1.25,drop,5,True,-2.3773,drop,False
+gaussian,1.25,deconvolution,5,True,-0.036764,fit-gaussian,False
+gaussian,1.25,drop,6,True,-2.3074,drop,False
+gaussian,1.25,deconvolution,6,True,0.020523,fit-gaussian,False
+gaussian,1.25,drop,7,True,-2.3229,drop,False
+gaussian,1.25,deconvolution,7,True,-0.01948,fit-gaussian,False
+gaussian,1.25,drop,8,True,-2.3527,drop,False
+gaussian,1.25,deconvolution,8,True,-0.029725,fit-gaussian,False
+gaussian,1.25,drop,9,True,-2.222,drop,False
+gaussian,1.25,deconvolution,9,True,0.040431,fit-gaussian,False
+gaussian,1.25,drop,10,True,-2.2774,drop,False
+gaussian,1.25,deconvolution,10,True,0.0107,fit-gaussian,False
+gaussian,1.25,drop,11,True,-2.1912,drop,False
+gaussian,1.25,deconvolution,11,True,0.1054,fit-gaussian,False
+gaussian,1.25,drop,12,True,-2.2811,drop,False
+gaussian,1.25,deconvolution,12,True,0.028169,fit-gaussian,False
+gaussian,1.25,drop,13,True,-2.2957,drop,False
+gaussian,1.25,deconvolution,13,True,-0.0080458,fit-gaussian,False
+gaussian,1.25,drop,14,True,-2.3128,drop,False
+gaussian,1.25,deconvolution,14,True,-0.015343,fit-gaussian,False
+gaussian,1.25,drop,15,True,-2.306,drop,False
+gaussian,1.25,deconvolution,15,True,-0.016429,fit-gaussian,False
+gaussian,1.25,drop,16,True,-2.3422,drop,False
+gaussian,1.25,deconvolution,16,True,-0.0069702,fit-gaussian,False
+gaussian,1.25,drop,17,True,-2.3008,drop,False
+gaussian,1.25,deconvolution,17,True,0.01549,fit-gaussian,False
+gaussian,1.25,drop,18,True,-2.3533,drop,False
+gaussian,1.25,deconvolution,18,True,-0.051609,fit-gaussian,False
+gaussian,1.25,drop,19,True,-2.2807,drop,False
+gaussian,1.25,deconvolution,19,True,0.022284,fit-gaussian,False
+gaussian,1.25,drop,20,True,-2.3013,drop,False
+gaussian,1.25,deconvolution,20,True,0.0052739,fit-gaussian,False
+gaussian,1.25,drop,21,True,-2.2968,drop,False
+gaussian,1.25,deconvolution,21,True,-0.012075,fit-gaussian,False
+gaussian,1.25,drop,22,True,-2.3133,drop,False
+gaussian,1.25,deconvolution,22,True,0.017561,fit-gaussian,False
+gaussian,1.25,drop,23,True,-2.3081,drop,False
+gaussian,1.25,deconvolution,23,True,-0.014336,fit-gaussian,False
+gaussian,1.25,drop,24,True,-2.2835,drop,False
+gaussian,1.25,deconvolution,24,True,0.023361,fit-gaussian,False
+gaussian,1.25,drop,25,True,-2.354,drop,False
+gaussian,1.25,deconvolution,25,True,-0.01275,fit-gaussian,False
+gaussian,1.25,drop,26,True,-2.2936,drop,False
+gaussian,1.25,deconvolution,26,True,0.038255,fit-gaussian,False
+gaussian,1.25,drop,27,True,-2.3286,drop,False
+gaussian,1.25,deconvolution,27,True,0.0001371,fit-gaussian,False
+gaussian,1.25,drop,28,True,-2.2771,drop,False
+gaussian,1.25,deconvolution,28,True,0.020767,fit-gaussian,False
+gaussian,1.25,drop,29,True,-2.2556,drop,False
+gaussian,1.25,deconvolution,29,True,-0.0013042,fit-gaussian,False
+gaussian,1.5,drop,0,True,-0.31341,drop,False
+gaussian,1.5,deconvolution,0,True,-0.015799,fit-gaussian,False
+gaussian,1.5,drop,1,True,-0.53953,drop,False
+gaussian,1.5,deconvolution,1,True,0.0018571,fit-gaussian,False
+gaussian,1.5,drop,2,True,-0.59338,drop,False
+gaussian,1.5,deconvolution,2,True,-0.035124,fit-gaussian,False
+gaussian,1.5,drop,3,True,-0.51641,drop,False
+gaussian,1.5,deconvolution,3,True,0.030625,fit-gaussian,False
+gaussian,1.5,drop,4,True,-0.2646,drop,False
+gaussian,1.5,deconvolution,4,True,0.019046,fit-gaussian,False
+gaussian,1.5,drop,5,True,-0.28657,drop,False
+gaussian,1.5,deconvolution,5,True,0.0062256,fit-gaussian,False
+gaussian,1.5,drop,6,True,-0.29802,drop,False
+gaussian,1.5,deconvolution,6,True,0.0079382,fit-gaussian,False
+gaussian,1.5,drop,7,True,-0.34897,drop,False
+gaussian,1.5,deconvolution,7,True,-0.038621,fit-gaussian,False
+gaussian,1.5,drop,8,True,-0.3592,drop,False
+gaussian,1.5,deconvolution,8,True,-0.045015,fit-gaussian,False
+gaussian,1.5,drop,9,True,-0.34115,drop,False
+gaussian,1.5,deconvolution,9,True,-0.050875,fit-gaussian,False
+gaussian,1.5,drop,10,True,-0.29335,drop,False
+gaussian,1.5,deconvolution,10,True,0.0030032,fit-gaussian,False
+gaussian,1.5,drop,11,True,-0.23345,drop,False
+gaussian,1.5,deconvolution,11,True,0.043748,fit-gaussian,False
+gaussian,1.5,drop,12,True,-0.54843,drop,False
+gaussian,1.5,deconvolution,12,True,0.00091077,fit-gaussian,False
+gaussian,1.5,drop,13,True,-0.33314,drop,False
+gaussian,1.5,deconvolution,13,True,-0.044857,fit-gaussian,False
+gaussian,1.5,drop,14,True,-0.55123,drop,False
+gaussian,1.5,deconvolution,14,True,-0.020232,fit-gaussian,False
+gaussian,1.5,drop,15,True,-0.32174,drop,False
+gaussian,1.5,deconvolution,15,True,-0.037361,fit-gaussian,False
+gaussian,1.5,drop,16,True,-0.33064,drop,False
+gaussian,1.5,deconvolution,16,True,-0.017456,fit-gaussian,False
+gaussian,1.5,drop,17,True,-0.3365,drop,False
+gaussian,1.5,deconvolution,17,True,-0.033335,fit-gaussian,False
+gaussian,1.5,drop,18,True,-0.32503,drop,False
+gaussian,1.5,deconvolution,18,True,-0.050103,fit-gaussian,False
+gaussian,1.5,drop,19,True,-0.25318,drop,False
+gaussian,1.5,deconvolution,19,True,0.047757,fit-gaussian,False
+gaussian,1.5,drop,20,True,-0.55168,drop,False
+gaussian,1.5,deconvolution,20,True,-0.013517,fit-gaussian,False
+gaussian,1.5,drop,21,True,-0.39763,drop,False
+gaussian,1.5,deconvolution,21,True,-0.091876,fit-gaussian,False
+gaussian,1.5,drop,22,True,-0.53388,drop,False
+gaussian,1.5,deconvolution,22,True,-0.013263,fit-gaussian,False
+gaussian,1.5,drop,23,True,-0.2744,drop,False
+gaussian,1.5,deconvolution,23,True,0.04302,fit-gaussian,False
+gaussian,1.5,drop,24,True,-0.27336,drop,False
+gaussian,1.5,deconvolution,24,True,0.015463,fit-gaussian,False
+gaussian,1.5,drop,25,True,-0.26926,drop,False
+gaussian,1.5,deconvolution,25,True,0.012045,fit-gaussian,False
+gaussian,1.5,drop,26,True,-0.26277,drop,False
+gaussian,1.5,deconvolution,26,True,0.046876,fit-gaussian,False
+gaussian,1.5,drop,27,True,-0.23553,drop,False
+gaussian,1.5,deconvolution,27,True,0.021052,fit-gaussian,False
+gaussian,1.5,drop,28,True,-0.31316,drop,False
+gaussian,1.5,deconvolution,28,True,-0.011286,fit-gaussian,False
+gaussian,1.5,drop,29,True,-0.52042,drop,False
+gaussian,1.5,deconvolution,29,True,-0.018025,fit-gaussian,False
+gaussian,2,drop,0,True,0.014999,baseline,False
+gaussian,2,deconvolution,0,True,0.014999,baseline,False
+gaussian,2,drop,1,True,-0.015075,baseline,False
+gaussian,2,deconvolution,1,True,-0.015075,baseline,False
+gaussian,2,drop,2,True,0.069398,baseline,False
+gaussian,2,deconvolution,2,True,0.069398,baseline,False
+gaussian,2,drop,3,True,0.11056,baseline,False
+gaussian,2,deconvolution,3,True,0.11056,baseline,False
+gaussian,2,drop,4,True,0.014798,baseline,False
+gaussian,2,deconvolution,4,True,0.014798,baseline,False
+gaussian,2,drop,5,True,-0.0058151,baseline,False
+gaussian,2,deconvolution,5,True,-0.0058151,baseline,False
+gaussian,2,drop,6,True,-0.035579,baseline,False
+gaussian,2,deconvolution,6,True,-0.035579,baseline,False
+gaussian,2,drop,7,True,0.046816,baseline,False
+gaussian,2,deconvolution,7,True,0.046816,baseline,False
+gaussian,2,drop,8,True,0.10582,baseline,False
+gaussian,2,deconvolution,8,True,0.10582,baseline,False
+gaussian,2,drop,9,True,-0.015557,baseline,False
+gaussian,2,deconvolution,9,True,-0.015557,baseline,False
+gaussian,2,drop,10,True,0.037227,baseline,False
+gaussian,2,deconvolution,10,True,0.037227,baseline,False
+gaussian,2,drop,11,True,0.076151,baseline,False
+gaussian,2,deconvolution,11,True,0.076151,baseline,False
+gaussian,2,drop,12,True,-0.033663,baseline,False
+gaussian,2,deconvolution,12,True,-0.033663,baseline,False
+gaussian,2,drop,13,True,0.014537,baseline,False
+gaussian,2,deconvolution,13,True,0.014537,baseline,False
+gaussian,2,drop,14,True,-0.032365,baseline,False
+gaussian,2,deconvolution,14,True,-0.032365,baseline,False
+gaussian,2,drop,15,True,-0.008305,baseline,False
+gaussian,2,deconvolution,15,True,-0.008305,baseline,False
+gaussian,2,drop,16,True,-0.035604,baseline,False
+gaussian,2,deconvolution,16,True,-0.035604,baseline,False
+gaussian,2,drop,17,True,-0.039497,baseline,False
+gaussian,2,deconvolution,17,True,-0.039497,baseline,False
+gaussian,2,drop,18,True,-0.033123,baseline,False
+gaussian,2,deconvolution,18,True,-0.033123,baseline,False
+gaussian,2,drop,19,True,0.053694,baseline,False
+gaussian,2,deconvolution,19,True,0.053694,baseline,False
+gaussian,2,drop,20,True,-0.045294,baseline,False
+gaussian,2,deconvolution,20,True,-0.045294,baseline,False
+gaussian,2,drop,21,True,-0.038037,baseline,False
+gaussian,2,deconvolution,21,True,-0.038037,baseline,False
+gaussian,2,drop,22,True,-0.019124,baseline,False
+gaussian,2,deconvolution,22,True,-0.019124,baseline,False
+gaussian,2,drop,23,True,-0.0069698,baseline,False
+gaussian,2,deconvolution,23,True,-0.0069698,baseline,False
+gaussian,2,drop,24,True,-0.022749,baseline,False
+gaussian,2,deconvolution,24,True,-0.022749,baseline,False
+gaussian,2,drop,25,True,0.0064132,baseline,False
+gaussian,2,deconvolution,25,True,0.0064132,baseline,False
+gaussian,2,drop,26,True,0.061888,baseline,False
+gaussian,2,deconvolution,26,True,0.061888,baseline,False
+gaussian,2,drop,27,True,0.060076,baseline,False
+gaussian,2,deconvolution,27,True,0.060076,baseline,False
+gaussian,2,drop,28,True,0.071983,baseline,False
+gaussian,2,deconvolution,28,True,0.071983,baseline,False
+gaussian,2,drop,29,True,0.047432,baseline,False
+gaussian,2,deconvolution,29,True,0.047432,baseline,False
+emg tau=sigma,1,drop,0,True,197.9,drop,False
+emg tau=sigma,1,deconvolution,0,True,-0.022777,fit-emg,False
+emg tau=sigma,1,drop,1,True,197.93,drop,False
+emg tau=sigma,1,deconvolution,1,True,-0.08905,fit-emg,False
+emg tau=sigma,1,drop,2,True,197.91,drop,False
+emg tau=sigma,1,deconvolution,2,True,0.077028,fit-emg,False
+emg tau=sigma,1,drop,3,True,198,drop,False
+emg tau=sigma,1,deconvolution,3,True,0.044614,fit-emg,False
+emg tau=sigma,1,drop,4,True,197.94,drop,False
+emg tau=sigma,1,deconvolution,4,True,-0.018958,fit-emg,False
+emg tau=sigma,1,drop,5,True,198,drop,False
+emg tau=sigma,1,deconvolution,5,True,0.04581,fit-emg,False
+emg tau=sigma,1,drop,6,True,197.94,drop,False
+emg tau=sigma,1,deconvolution,6,True,-0.0068185,fit-emg,False
+emg tau=sigma,1,drop,7,True,198.06,drop,False
+emg tau=sigma,1,deconvolution,7,True,-0.00033783,fit-emg,False
+emg tau=sigma,1,drop,8,True,197.98,drop,False
+emg tau=sigma,1,deconvolution,8,True,0.056165,fit-emg,False
+emg tau=sigma,1,drop,9,True,197.97,drop,False
+emg tau=sigma,1,deconvolution,9,True,-0.078221,fit-emg,False
+emg tau=sigma,1,drop,10,True,197.93,drop,False
+emg tau=sigma,1,deconvolution,10,True,0.012097,fit-emg,False
+emg tau=sigma,1,drop,11,True,198.02,drop,False
+emg tau=sigma,1,deconvolution,11,True,0.032226,fit-emg,False
+emg tau=sigma,1,drop,12,True,198.01,drop,False
+emg tau=sigma,1,deconvolution,12,True,0.11401,fit-emg,False
+emg tau=sigma,1,drop,13,True,197.93,drop,False
+emg tau=sigma,1,deconvolution,13,True,-0.011284,fit-emg,False
+emg tau=sigma,1,drop,14,True,197.92,drop,False
+emg tau=sigma,1,deconvolution,14,True,-0.055066,fit-emg,False
+emg tau=sigma,1,drop,15,True,197.96,drop,False
+emg tau=sigma,1,deconvolution,15,True,-0.053496,fit-emg,False
+emg tau=sigma,1,drop,16,True,197.95,drop,False
+emg tau=sigma,1,deconvolution,16,True,-0.034724,fit-emg,False
+emg tau=sigma,1,drop,17,True,197.97,drop,False
+emg tau=sigma,1,deconvolution,17,True,0.13485,fit-emg,False
+emg tau=sigma,1,drop,18,True,197.83,drop,False
+emg tau=sigma,1,deconvolution,18,True,-0.1763,fit-emg,False
+emg tau=sigma,1,drop,19,True,197.99,drop,False
+emg tau=sigma,1,deconvolution,19,True,0.026314,fit-emg,False
+emg tau=sigma,1,drop,20,True,197.85,drop,False
+emg tau=sigma,1,deconvolution,20,True,-0.16077,fit-emg,False
+emg tau=sigma,1,drop,21,True,197.95,drop,False
+emg tau=sigma,1,deconvolution,21,True,-0.060615,fit-emg,False
+emg tau=sigma,1,drop,22,True,197.94,drop,False
+emg tau=sigma,1,deconvolution,22,True,0.042349,fit-emg,False
+emg tau=sigma,1,drop,23,True,197.98,drop,False
+emg tau=sigma,1,deconvolution,23,True,0.10191,fit-emg,False
+emg tau=sigma,1,drop,24,True,198,drop,False
+emg tau=sigma,1,deconvolution,24,True,0.065934,fit-emg,False
+emg tau=sigma,1,drop,25,True,197.93,drop,False
+emg tau=sigma,1,deconvolution,25,True,-0.028518,fit-emg,False
+emg tau=sigma,1,drop,26,True,197.89,drop,False
+emg tau=sigma,1,deconvolution,26,True,0.012836,fit-emg,False
+emg tau=sigma,1,drop,27,True,197.99,drop,False
+emg tau=sigma,1,deconvolution,27,True,0.064742,fit-emg,False
+emg tau=sigma,1,drop,28,True,197.91,drop,False
+emg tau=sigma,1,deconvolution,28,True,-0.080302,fit-emg,False
+emg tau=sigma,1,drop,29,True,197.99,drop,False
+emg tau=sigma,1,deconvolution,29,True,-0.0075596,fit-emg,False
+emg tau=sigma,1.25,drop,0,True,7.6903,drop,False
+emg tau=sigma,1.25,deconvolution,0,True,-0.055315,fit-emg,False
+emg tau=sigma,1.25,drop,1,True,7.7265,drop,False
+emg tau=sigma,1.25,deconvolution,1,True,0.0082114,fit-emg,False
+emg tau=sigma,1.25,drop,2,True,7.7523,drop,False
+emg tau=sigma,1.25,deconvolution,2,True,-0.078848,fit-emg,False
+emg tau=sigma,1.25,drop,3,True,7.7768,drop,False
+emg tau=sigma,1.25,deconvolution,3,True,0.015243,fit-emg,False
+emg tau=sigma,1.25,drop,4,True,7.7872,drop,False
+emg tau=sigma,1.25,deconvolution,4,True,0.016792,fit-emg,False
+emg tau=sigma,1.25,drop,5,True,7.6779,drop,False
+emg tau=sigma,1.25,deconvolution,5,True,-0.068815,fit-emg,False
+emg tau=sigma,1.25,drop,6,True,7.8348,drop,False
+emg tau=sigma,1.25,deconvolution,6,True,0.03681,fit-emg,False
+emg tau=sigma,1.25,drop,7,True,7.7337,drop,False
+emg tau=sigma,1.25,deconvolution,7,True,-0.079615,fit-emg,False
+emg tau=sigma,1.25,drop,8,True,7.7266,drop,False
+emg tau=sigma,1.25,deconvolution,8,True,-0.0072827,fit-emg,False
+emg tau=sigma,1.25,drop,9,True,7.7754,drop,False
+emg tau=sigma,1.25,deconvolution,9,True,0.0030831,fit-emg,False
+emg tau=sigma,1.25,drop,10,True,7.757,drop,False
+emg tau=sigma,1.25,deconvolution,10,True,0.05908,fit-emg,False
+emg tau=sigma,1.25,drop,11,True,7.8273,drop,False
+emg tau=sigma,1.25,deconvolution,11,True,0.045044,fit-emg,False
+emg tau=sigma,1.25,drop,12,True,7.6786,drop,False
+emg tau=sigma,1.25,deconvolution,12,True,0.0031924,fit-emg,False
+emg tau=sigma,1.25,drop,13,True,7.7451,drop,False
+emg tau=sigma,1.25,deconvolution,13,True,-0.076231,fit-emg,False
+emg tau=sigma,1.25,drop,14,True,7.7176,drop,False
+emg tau=sigma,1.25,deconvolution,14,True,-0.094051,fit-emg,False
+emg tau=sigma,1.25,drop,15,True,7.6836,drop,False
+emg tau=sigma,1.25,deconvolution,15,True,-0.037126,fit-emg,False
+emg tau=sigma,1.25,drop,16,True,7.8156,drop,False
+emg tau=sigma,1.25,deconvolution,16,True,0.024739,fit-emg,False
+emg tau=sigma,1.25,drop,17,True,7.6826,drop,False
+emg tau=sigma,1.25,deconvolution,17,True,-0.095567,fit-emg,False
+emg tau=sigma,1.25,drop,18,True,7.7409,drop,False
+emg tau=sigma,1.25,deconvolution,18,True,0.03848,fit-emg,False
+emg tau=sigma,1.25,drop,19,True,7.7547,drop,False
+emg tau=sigma,1.25,deconvolution,19,True,-0.014968,fit-emg,False
+emg tau=sigma,1.25,drop,20,True,7.8985,drop,False
+emg tau=sigma,1.25,deconvolution,20,True,0.093985,fit-emg,False
+emg tau=sigma,1.25,drop,21,True,7.7876,drop,False
+emg tau=sigma,1.25,deconvolution,21,True,-0.025491,fit-emg,False
+emg tau=sigma,1.25,drop,22,True,7.7534,drop,False
+emg tau=sigma,1.25,deconvolution,22,True,-0.023975,fit-emg,False
+emg tau=sigma,1.25,drop,23,True,7.6272,drop,False
+emg tau=sigma,1.25,deconvolution,23,True,-0.13168,fit-emg,False
+emg tau=sigma,1.25,drop,24,True,7.6993,drop,False
+emg tau=sigma,1.25,deconvolution,24,True,-0.065831,fit-emg,False
+emg tau=sigma,1.25,drop,25,True,7.8017,drop,False
+emg tau=sigma,1.25,deconvolution,25,True,0.017008,fit-emg,False
+emg tau=sigma,1.25,drop,26,True,7.7595,drop,False
+emg tau=sigma,1.25,deconvolution,26,True,-0.055735,fit-emg,False
+emg tau=sigma,1.25,drop,27,True,7.777,drop,False
+emg tau=sigma,1.25,deconvolution,27,True,-0.015057,fit-emg,False
+emg tau=sigma,1.25,drop,28,True,7.8051,drop,False
+emg tau=sigma,1.25,deconvolution,28,True,0.015695,fit-emg,False
+emg tau=sigma,1.25,drop,29,True,7.7383,drop,False
+emg tau=sigma,1.25,deconvolution,29,True,-0.017405,fit-emg,False
+emg tau=sigma,1.5,drop,0,True,7.0606,drop,False
+emg tau=sigma,1.5,deconvolution,0,True,-0.03327,fit-emg,False
+emg tau=sigma,1.5,drop,1,True,6.0915,drop,False
+emg tau=sigma,1.5,deconvolution,1,True,-0.048253,fit-emg,False
+emg tau=sigma,1.5,drop,2,True,7.1725,drop,False
+emg tau=sigma,1.5,deconvolution,2,True,-0.02504,fit-emg,False
+emg tau=sigma,1.5,drop,3,True,6.0684,drop,False
+emg tau=sigma,1.5,deconvolution,3,True,-0.05452,fit-emg,False
+emg tau=sigma,1.5,drop,4,True,6.1243,drop,False
+emg tau=sigma,1.5,deconvolution,4,True,-0.059283,fit-emg,False
+emg tau=sigma,1.5,drop,5,True,7.0899,drop,False
+emg tau=sigma,1.5,deconvolution,5,True,-0.054134,fit-emg,False
+emg tau=sigma,1.5,drop,6,True,7.0571,drop,False
+emg tau=sigma,1.5,deconvolution,6,True,-0.043551,fit-emg,False
+emg tau=sigma,1.5,drop,7,True,6.0913,drop,False
+emg tau=sigma,1.5,deconvolution,7,True,-0.049709,fit-emg,False
+emg tau=sigma,1.5,drop,8,True,7.0866,drop,False
+emg tau=sigma,1.5,deconvolution,8,True,-0.052295,fit-emg,False
+emg tau=sigma,1.5,drop,9,True,7.1076,drop,False
+emg tau=sigma,1.5,deconvolution,9,True,0.0132,fit-emg,False
+emg tau=sigma,1.5,drop,10,True,6.1444,drop,False
+emg tau=sigma,1.5,deconvolution,10,True,-0.069813,fit-emg,False
+emg tau=sigma,1.5,drop,11,True,7.0696,drop,False
+emg tau=sigma,1.5,deconvolution,11,True,-0.048259,fit-emg,False
+emg tau=sigma,1.5,drop,12,True,6.1258,drop,False
+emg tau=sigma,1.5,deconvolution,12,True,-0.05343,fit-emg,False
+emg tau=sigma,1.5,drop,13,True,7.0042,drop,False
+emg tau=sigma,1.5,deconvolution,13,True,-0.07243,fit-emg,False
+emg tau=sigma,1.5,drop,14,True,6.0887,drop,False
+emg tau=sigma,1.5,deconvolution,14,True,-0.097442,fit-emg,False
+emg tau=sigma,1.5,drop,15,True,6.2279,drop,False
+emg tau=sigma,1.5,deconvolution,15,True,0.018714,fit-emg,False
+emg tau=sigma,1.5,drop,16,True,6.2002,drop,False
+emg tau=sigma,1.5,deconvolution,16,True,0.027667,fit-emg,False
+emg tau=sigma,1.5,drop,17,True,6.1673,drop,False
+emg tau=sigma,1.5,deconvolution,17,True,0.027296,fit-emg,False
+emg tau=sigma,1.5,drop,18,True,6.0792,drop,False
+emg tau=sigma,1.5,deconvolution,18,True,-0.090303,fit-emg,False
+emg tau=sigma,1.5,drop,19,True,6.0548,drop,False
+emg tau=sigma,1.5,deconvolution,19,True,-0.089037,fit-emg,False
+emg tau=sigma,1.5,drop,20,True,6.1562,drop,False
+emg tau=sigma,1.5,deconvolution,20,True,-0.06108,fit-emg,False
+emg tau=sigma,1.5,drop,21,True,7.1071,drop,False
+emg tau=sigma,1.5,deconvolution,21,True,-0.01564,fit-emg,False
+emg tau=sigma,1.5,drop,22,True,6.2079,drop,False
+emg tau=sigma,1.5,deconvolution,22,True,0.016083,fit-emg,False
+emg tau=sigma,1.5,drop,23,True,7.1417,drop,False
+emg tau=sigma,1.5,deconvolution,23,True,-0.042169,fit-emg,False
+emg tau=sigma,1.5,drop,24,True,6.1173,drop,False
+emg tau=sigma,1.5,deconvolution,24,True,-0.017909,fit-emg,False
+emg tau=sigma,1.5,drop,25,True,6.2771,drop,False
+emg tau=sigma,1.5,deconvolution,25,True,0.028232,fit-emg,False
+emg tau=sigma,1.5,drop,26,True,6.9836,drop,False
+emg tau=sigma,1.5,deconvolution,26,True,-0.091322,fit-emg,False
+emg tau=sigma,1.5,drop,27,True,6.1074,drop,False
+emg tau=sigma,1.5,deconvolution,27,True,-0.032404,fit-emg,False
+emg tau=sigma,1.5,drop,28,True,7.1872,drop,False
+emg tau=sigma,1.5,deconvolution,28,True,-0.0039669,fit-emg,False
+emg tau=sigma,1.5,drop,29,True,7.2504,drop,False
+emg tau=sigma,1.5,deconvolution,29,True,0.055167,fit-emg,False
+emg tau=sigma,2,drop,0,True,1.4593,drop,False
+emg tau=sigma,2,deconvolution,0,True,-0.096628,fit-emg,False
+emg tau=sigma,2,drop,1,True,1.6035,drop,False
+emg tau=sigma,2,deconvolution,1,True,-0.018898,fit-emg,False
+emg tau=sigma,2,drop,2,True,1.3913,drop,False
+emg tau=sigma,2,deconvolution,2,True,-0.086109,fit-emg,False
+emg tau=sigma,2,drop,3,True,1.6407,drop,False
+emg tau=sigma,2,deconvolution,3,True,0.00050407,fit-emg,False
+emg tau=sigma,2,drop,4,True,1.599,drop,False
+emg tau=sigma,2,deconvolution,4,True,0.014759,fit-emg,False
+emg tau=sigma,2,drop,5,True,1.5328,drop,False
+emg tau=sigma,2,deconvolution,5,True,-0.023518,fit-emg,False
+emg tau=sigma,2,drop,6,True,1.4936,drop,False
+emg tau=sigma,2,deconvolution,6,True,-0.097236,fit-emg,False
+emg tau=sigma,2,drop,7,True,1.7359,drop,False
+emg tau=sigma,2,deconvolution,7,True,-0.070963,fit-emg,False
+emg tau=sigma,2,drop,8,True,1.4635,drop,False
+emg tau=sigma,2,deconvolution,8,True,-0.058266,fit-emg,False
+emg tau=sigma,2,drop,9,True,1.3238,drop,False
+emg tau=sigma,2,deconvolution,9,True,-0.12056,fit-emg,False
+emg tau=sigma,2,drop,10,True,1.7943,drop,False
+emg tau=sigma,2,deconvolution,10,True,0.010041,fit-emg,False
+emg tau=sigma,2,drop,11,True,1.7711,drop,False
+emg tau=sigma,2,deconvolution,11,True,-0.014986,fit-emg,False
+emg tau=sigma,2,drop,12,True,1.4661,drop,False
+emg tau=sigma,2,deconvolution,12,True,0.010307,fit-emg,False
+emg tau=sigma,2,drop,13,True,1.3223,drop,False
+emg tau=sigma,2,deconvolution,13,True,-0.096799,fit-emg,False
+emg tau=sigma,2,drop,14,True,1.7548,drop,False
+emg tau=sigma,2,deconvolution,14,True,-0.011723,fit-emg,False
+emg tau=sigma,2,drop,15,True,1.4123,drop,False
+emg tau=sigma,2,deconvolution,15,True,-0.1045,fit-emg,False
+emg tau=sigma,2,drop,16,True,1.7335,drop,False
+emg tau=sigma,2,deconvolution,16,True,-0.033897,fit-emg,False
+emg tau=sigma,2,drop,17,True,1.6159,drop,False
+emg tau=sigma,2,deconvolution,17,True,-0.043698,fit-emg,False
+emg tau=sigma,2,drop,18,True,1.4925,drop,False
+emg tau=sigma,2,deconvolution,18,True,-0.078774,fit-emg,False
+emg tau=sigma,2,drop,19,True,1.7809,drop,False
+emg tau=sigma,2,deconvolution,19,True,-0.02815,fit-emg,False
+emg tau=sigma,2,drop,20,True,1.4182,drop,False
+emg tau=sigma,2,deconvolution,20,True,-0.014227,fit-emg,False
+emg tau=sigma,2,drop,21,True,1.5555,drop,False
+emg tau=sigma,2,deconvolution,21,True,0.033106,fit-emg,False
+emg tau=sigma,2,drop,22,True,1.396,drop,False
+emg tau=sigma,2,deconvolution,22,True,-0.042765,fit-emg,False
+emg tau=sigma,2,drop,23,True,1.5097,drop,False
+emg tau=sigma,2,deconvolution,23,True,-0.054746,fit-emg,False
+emg tau=sigma,2,drop,24,True,1.6841,drop,False
+emg tau=sigma,2,deconvolution,24,True,-0.10817,fit-emg,False
+emg tau=sigma,2,drop,25,True,1.5016,drop,False
+emg tau=sigma,2,deconvolution,25,True,-0.020028,fit-emg,False
+emg tau=sigma,2,drop,26,True,1.6256,drop,False
+emg tau=sigma,2,deconvolution,26,True,-0.1165,fit-emg,False
+emg tau=sigma,2,drop,27,True,1.2622,drop,False
+emg tau=sigma,2,deconvolution,27,True,-0.11633,fit-emg,False
+emg tau=sigma,2,drop,28,True,1.5921,drop,False
+emg tau=sigma,2,deconvolution,28,True,-0.083137,fit-emg,False
+emg tau=sigma,2,drop,29,True,1.5096,drop,False
+emg tau=sigma,2,deconvolution,29,True,0.0064098,fit-emg,False
+emg unequal tau,1,drop,0,True,197.57,drop,False
+emg unequal tau,1,deconvolution,0,True,-0.12321,fit-emg,False
+emg unequal tau,1,drop,1,True,197.71,drop,False
+emg unequal tau,1,deconvolution,1,True,0.042091,fit-emg,False
+emg unequal tau,1,drop,2,True,197.69,drop,False
+emg unequal tau,1,deconvolution,2,True,-0.07853,fit-emg,False
+emg unequal tau,1,drop,3,True,197.49,drop,False
+emg unequal tau,1,deconvolution,3,True,-0.046418,fit-emg,False
+emg unequal tau,1,drop,4,True,197.57,drop,False
+emg unequal tau,1,deconvolution,4,True,0.046955,fit-emg,False
+emg unequal tau,1,drop,5,True,197.63,drop,False
+emg unequal tau,1,deconvolution,5,True,0.12979,fit-emg,False
+emg unequal tau,1,drop,6,True,197.47,drop,False
+emg unequal tau,1,deconvolution,6,True,0.050018,fit-emg,False
+emg unequal tau,1,drop,7,True,197.59,drop,False
+emg unequal tau,1,deconvolution,7,True,0.089916,fit-emg,False
+emg unequal tau,1,drop,8,True,197.63,drop,False
+emg unequal tau,1,deconvolution,8,True,0.017186,fit-emg,False
+emg unequal tau,1,drop,9,True,197.68,drop,False
+emg unequal tau,1,deconvolution,9,True,0.053679,fit-emg,False
+emg unequal tau,1,drop,10,True,197.56,drop,False
+emg unequal tau,1,deconvolution,10,True,0.057593,fit-emg,False
+emg unequal tau,1,drop,11,True,197.69,drop,False
+emg unequal tau,1,deconvolution,11,True,0.089894,fit-emg,False
+emg unequal tau,1,drop,12,True,197.62,drop,False
+emg unequal tau,1,deconvolution,12,True,0.18834,fit-emg,False
+emg unequal tau,1,drop,13,True,197.55,drop,False
+emg unequal tau,1,deconvolution,13,True,-0.02793,fit-emg,False
+emg unequal tau,1,drop,14,True,197.58,drop,False
+emg unequal tau,1,deconvolution,14,True,-0.1045,fit-emg,False
+emg unequal tau,1,drop,15,True,197.54,drop,False
+emg unequal tau,1,deconvolution,15,True,-0.016648,fit-emg,False
+emg unequal tau,1,drop,16,True,184.84,drop,False
+emg unequal tau,1,deconvolution,16,True,-0.037934,fit-emg,False
+emg unequal tau,1,drop,17,True,184.9,drop,False
+emg unequal tau,1,deconvolution,17,True,0.01475,fit-emg,False
+emg unequal tau,1,drop,18,True,185.02,drop,False
+emg unequal tau,1,deconvolution,18,True,0.16594,fit-emg,False
+emg unequal tau,1,drop,19,True,197.66,drop,False
+emg unequal tau,1,deconvolution,19,True,0.090122,fit-emg,False
+emg unequal tau,1,drop,20,True,197.48,drop,False
+emg unequal tau,1,deconvolution,20,True,0.015015,fit-emg,False
+emg unequal tau,1,drop,21,True,197.58,drop,False
+emg unequal tau,1,deconvolution,21,True,0.035108,fit-emg,False
+emg unequal tau,1,drop,22,True,197.6,drop,False
+emg unequal tau,1,deconvolution,22,True,-0.037813,fit-emg,False
+emg unequal tau,1,drop,23,True,197.55,drop,False
+emg unequal tau,1,deconvolution,23,True,-0.017061,fit-emg,False
+emg unequal tau,1,drop,24,True,184.91,drop,False
+emg unequal tau,1,deconvolution,24,True,-0.0050324,fit-emg,False
+emg unequal tau,1,drop,25,True,197.57,drop,False
+emg unequal tau,1,deconvolution,25,True,0.089754,fit-emg,False
+emg unequal tau,1,drop,26,True,197.56,drop,False
+emg unequal tau,1,deconvolution,26,True,0.021798,fit-emg,False
+emg unequal tau,1,drop,27,True,197.54,drop,False
+emg unequal tau,1,deconvolution,27,True,-0.1068,fit-emg,False
+emg unequal tau,1,drop,28,True,197.54,drop,False
+emg unequal tau,1,deconvolution,28,True,-0.10237,fit-emg,False
+emg unequal tau,1,drop,29,True,197.57,drop,False
+emg unequal tau,1,deconvolution,29,True,-0.025178,fit-emg,False
+emg unequal tau,1.25,drop,0,True,11.107,drop,False
+emg unequal tau,1.25,deconvolution,0,True,0.042375,fit-emg,False
+emg unequal tau,1.25,drop,1,True,11.074,drop,False
+emg unequal tau,1.25,deconvolution,1,True,-0.017207,fit-emg,False
+emg unequal tau,1.25,drop,2,True,11.035,drop,False
+emg unequal tau,1.25,deconvolution,2,True,-0.05,fit-emg,False
+emg unequal tau,1.25,drop,3,True,11.092,drop,False
+emg unequal tau,1.25,deconvolution,3,True,-0.01202,fit-emg,False
+emg unequal tau,1.25,drop,4,True,11.103,drop,False
+emg unequal tau,1.25,deconvolution,4,True,0.054238,fit-emg,False
+emg unequal tau,1.25,drop,5,True,11.061,drop,False
+emg unequal tau,1.25,deconvolution,5,True,-0.0028902,fit-emg,False
+emg unequal tau,1.25,drop,6,True,11.15,drop,False
+emg unequal tau,1.25,deconvolution,6,True,0.036916,fit-emg,False
+emg unequal tau,1.25,drop,7,True,11.046,drop,False
+emg unequal tau,1.25,deconvolution,7,True,-0.032022,fit-emg,False
+emg unequal tau,1.25,drop,8,True,10.951,drop,False
+emg unequal tau,1.25,deconvolution,8,True,-0.11597,fit-emg,False
+emg unequal tau,1.25,drop,9,True,11.016,drop,False
+emg unequal tau,1.25,deconvolution,9,True,0.016682,fit-emg,False
+emg unequal tau,1.25,drop,10,True,11.009,drop,False
+emg unequal tau,1.25,deconvolution,10,True,-0.08119,fit-emg,False
+emg unequal tau,1.25,drop,11,True,10.986,drop,False
+emg unequal tau,1.25,deconvolution,11,True,-0.063554,fit-emg,False
+emg unequal tau,1.25,drop,12,True,11.048,drop,False
+emg unequal tau,1.25,deconvolution,12,True,0.043092,fit-emg,False
+emg unequal tau,1.25,drop,13,True,11.05,drop,False
+emg unequal tau,1.25,deconvolution,13,True,0.024034,fit-emg,False
+emg unequal tau,1.25,drop,14,True,11.041,drop,False
+emg unequal tau,1.25,deconvolution,14,True,0.021465,fit-emg,False
+emg unequal tau,1.25,drop,15,True,11.062,drop,False
+emg unequal tau,1.25,deconvolution,15,True,-0.026804,fit-emg,False
+emg unequal tau,1.25,drop,16,True,11.048,drop,False
+emg unequal tau,1.25,deconvolution,16,True,-0.059511,fit-emg,False
+emg unequal tau,1.25,drop,17,True,11.065,drop,False
+emg unequal tau,1.25,deconvolution,17,True,-0.010682,fit-emg,False
+emg unequal tau,1.25,drop,18,True,11.093,drop,False
+emg unequal tau,1.25,deconvolution,18,True,0.035117,fit-emg,False
+emg unequal tau,1.25,drop,19,True,10.965,drop,False
+emg unequal tau,1.25,deconvolution,19,True,-0.095809,fit-emg,False
+emg unequal tau,1.25,drop,20,True,11.06,drop,False
+emg unequal tau,1.25,deconvolution,20,True,0.0078118,fit-emg,False
+emg unequal tau,1.25,drop,21,True,8.5793,drop,False
+emg unequal tau,1.25,deconvolution,21,True,-0.007145,fit-emg,False
+emg unequal tau,1.25,drop,22,True,11.092,drop,False
+emg unequal tau,1.25,deconvolution,22,True,-0.039322,fit-emg,False
+emg unequal tau,1.25,drop,23,True,11.016,drop,False
+emg unequal tau,1.25,deconvolution,23,True,-0.011586,fit-emg,False
+emg unequal tau,1.25,drop,24,True,10.967,drop,False
+emg unequal tau,1.25,deconvolution,24,True,-0.082036,fit-emg,False
+emg unequal tau,1.25,drop,25,True,11.062,drop,False
+emg unequal tau,1.25,deconvolution,25,True,0.0018199,fit-emg,False
+emg unequal tau,1.25,drop,26,True,11.014,drop,False
+emg unequal tau,1.25,deconvolution,26,True,-0.0078098,fit-emg,False
+emg unequal tau,1.25,drop,27,True,11.061,drop,False
+emg unequal tau,1.25,deconvolution,27,True,-0.045275,fit-emg,False
+emg unequal tau,1.25,drop,28,True,11.004,drop,False
+emg unequal tau,1.25,deconvolution,28,True,-0.016837,fit-emg,False
+emg unequal tau,1.25,drop,29,True,11.009,drop,False
+emg unequal tau,1.25,deconvolution,29,True,-0.050564,fit-emg,False
+emg unequal tau,1.5,drop,0,True,9.2037,drop,False
+emg unequal tau,1.5,deconvolution,0,True,0.014729,fit-emg,False
+emg unequal tau,1.5,drop,1,True,9.1458,drop,False
+emg unequal tau,1.5,deconvolution,1,True,-0.034479,fit-emg,False
+emg unequal tau,1.5,drop,2,True,9.1566,drop,False
+emg unequal tau,1.5,deconvolution,2,True,-0.032331,fit-emg,False
+emg unequal tau,1.5,drop,3,True,9.2303,drop,False
+emg unequal tau,1.5,deconvolution,3,True,0.022461,fit-emg,False
+emg unequal tau,1.5,drop,4,True,9.2641,drop,False
+emg unequal tau,1.5,deconvolution,4,True,0.029265,fit-emg,False
+emg unequal tau,1.5,drop,5,True,9.1532,drop,False
+emg unequal tau,1.5,deconvolution,5,True,-0.03493,fit-emg,False
+emg unequal tau,1.5,drop,6,True,9.1694,drop,False
+emg unequal tau,1.5,deconvolution,6,True,-0.032488,fit-emg,False
+emg unequal tau,1.5,drop,7,True,9.1629,drop,False
+emg unequal tau,1.5,deconvolution,7,True,-0.021908,fit-emg,False
+emg unequal tau,1.5,drop,8,True,9.1204,drop,False
+emg unequal tau,1.5,deconvolution,8,True,-0.047978,fit-emg,False
+emg unequal tau,1.5,drop,9,True,9.2356,drop,False
+emg unequal tau,1.5,deconvolution,9,True,0.016102,fit-emg,False
+emg unequal tau,1.5,drop,10,True,9.2401,drop,False
+emg unequal tau,1.5,deconvolution,10,True,0.0029984,fit-emg,False
+emg unequal tau,1.5,drop,11,True,9.1972,drop,False
+emg unequal tau,1.5,deconvolution,11,True,0.0014086,fit-emg,False
+emg unequal tau,1.5,drop,12,True,9.1958,drop,False
+emg unequal tau,1.5,deconvolution,12,True,-0.030565,fit-emg,False
+emg unequal tau,1.5,drop,13,True,9.2671,drop,False
+emg unequal tau,1.5,deconvolution,13,True,0.10208,fit-emg,False
+emg unequal tau,1.5,drop,14,True,9.2083,drop,False
+emg unequal tau,1.5,deconvolution,14,True,0.011491,fit-emg,False
+emg unequal tau,1.5,drop,15,True,9.2194,drop,False
+emg unequal tau,1.5,deconvolution,15,True,-0.021813,fit-emg,False
+emg unequal tau,1.5,drop,16,True,9.2432,drop,False
+emg unequal tau,1.5,deconvolution,16,True,0.0058835,fit-emg,False
+emg unequal tau,1.5,drop,17,True,9.2595,drop,False
+emg unequal tau,1.5,deconvolution,17,True,0.036858,fit-emg,False
+emg unequal tau,1.5,drop,18,True,9.2324,drop,False
+emg unequal tau,1.5,deconvolution,18,True,0.012479,fit-emg,False
+emg unequal tau,1.5,drop,19,True,9.1877,drop,False
+emg unequal tau,1.5,deconvolution,19,True,-0.018788,fit-emg,False
+emg unequal tau,1.5,drop,20,True,9.152,drop,False
+emg unequal tau,1.5,deconvolution,20,True,-0.024822,fit-emg,False
+emg unequal tau,1.5,drop,21,True,9.2128,drop,False
+emg unequal tau,1.5,deconvolution,21,True,-0.025905,fit-emg,False
+emg unequal tau,1.5,drop,22,True,7.9062,drop,False
+emg unequal tau,1.5,deconvolution,22,True,-0.074712,fit-emg,False
+emg unequal tau,1.5,drop,23,True,9.1953,drop,False
+emg unequal tau,1.5,deconvolution,23,True,-0.017893,fit-emg,False
+emg unequal tau,1.5,drop,24,True,9.2183,drop,False
+emg unequal tau,1.5,deconvolution,24,True,0.025768,fit-emg,False
+emg unequal tau,1.5,drop,25,True,9.3101,drop,False
+emg unequal tau,1.5,deconvolution,25,True,0.10048,fit-emg,False
+emg unequal tau,1.5,drop,26,True,9.1006,drop,False
+emg unequal tau,1.5,deconvolution,26,True,-0.094301,fit-emg,False
+emg unequal tau,1.5,drop,27,True,7.964,drop,False
+emg unequal tau,1.5,deconvolution,27,True,0.024106,fit-emg,False
+emg unequal tau,1.5,drop,28,True,9.1717,drop,False
+emg unequal tau,1.5,deconvolution,28,True,-0.077378,fit-emg,False
+emg unequal tau,1.5,drop,29,True,9.1575,drop,False
+emg unequal tau,1.5,deconvolution,29,True,-0.06204,fit-emg,False
+emg unequal tau,2,drop,0,True,2.3615,drop,False
+emg unequal tau,2,deconvolution,0,True,-0.059543,fit-emg,False
+emg unequal tau,2,drop,1,True,2.4891,drop,False
+emg unequal tau,2,deconvolution,1,True,0.030405,fit-emg,False
+emg unequal tau,2,drop,2,True,2.4198,drop,False
+emg unequal tau,2,deconvolution,2,True,-0.02197,fit-emg,False
+emg unequal tau,2,drop,3,True,2.4399,drop,False
+emg unequal tau,2,deconvolution,3,True,0.021587,fit-emg,False
+emg unequal tau,2,drop,4,True,2.4124,drop,False
+emg unequal tau,2,deconvolution,4,True,-0.032677,fit-emg,False
+emg unequal tau,2,drop,5,True,2.3927,drop,False
+emg unequal tau,2,deconvolution,5,True,-0.032975,fit-emg,False
+emg unequal tau,2,drop,6,True,2.4505,drop,False
+emg unequal tau,2,deconvolution,6,True,0.020807,fit-emg,False
+emg unequal tau,2,drop,7,True,2.666,drop,False
+emg unequal tau,2,deconvolution,7,True,-0.027786,fit-emg,False
+emg unequal tau,2,drop,8,True,2.6946,drop,False
+emg unequal tau,2,deconvolution,8,True,0.013525,fit-emg,False
+emg unequal tau,2,drop,9,True,2.5113,drop,False
+emg unequal tau,2,deconvolution,9,True,0.041769,fit-emg,False
+emg unequal tau,2,drop,10,True,2.1672,drop,False
+emg unequal tau,2,deconvolution,10,True,-0.009846,fit-emg,False
+emg unequal tau,2,drop,11,True,2.5297,drop,False
+emg unequal tau,2,deconvolution,11,True,0.075032,fit-emg,False
+emg unequal tau,2,drop,12,True,2.6422,drop,False
+emg unequal tau,2,deconvolution,12,True,-0.060808,fit-emg,False
+emg unequal tau,2,drop,13,True,2.3576,drop,False
+emg unequal tau,2,deconvolution,13,True,-0.044391,fit-emg,False
+emg unequal tau,2,drop,14,True,2.8044,drop,False
+emg unequal tau,2,deconvolution,14,True,0.07296,fit-emg,False
+emg unequal tau,2,drop,15,True,2.7287,drop,False
+emg unequal tau,2,deconvolution,15,True,0.047733,fit-emg,False
+emg unequal tau,2,drop,16,True,2.2247,drop,False
+emg unequal tau,2,deconvolution,16,True,0.023059,fit-emg,False
+emg unequal tau,2,drop,17,True,2.4691,drop,False
+emg unequal tau,2,deconvolution,17,True,0.019279,fit-emg,False
+emg unequal tau,2,drop,18,True,2.4511,drop,False
+emg unequal tau,2,deconvolution,18,True,-0.031425,fit-emg,False
+emg unequal tau,2,drop,19,True,2.4893,drop,False
+emg unequal tau,2,deconvolution,19,True,0.038709,fit-emg,False
+emg unequal tau,2,drop,20,True,2.4516,drop,False
+emg unequal tau,2,deconvolution,20,True,-0.05185,fit-emg,False
+emg unequal tau,2,drop,21,True,2.436,drop,False
+emg unequal tau,2,deconvolution,21,True,-0.0001071,fit-emg,False
+emg unequal tau,2,drop,22,True,2.7401,drop,False
+emg unequal tau,2,deconvolution,22,True,0.01211,fit-emg,False
+emg unequal tau,2,drop,23,True,2.4288,drop,False
+emg unequal tau,2,deconvolution,23,True,-0.017416,fit-emg,False
+emg unequal tau,2,drop,24,True,2.3776,drop,False
+emg unequal tau,2,deconvolution,24,True,-0.067306,fit-emg,False
+emg unequal tau,2,drop,25,True,2.4056,drop,False
+emg unequal tau,2,deconvolution,25,True,0.014319,fit-emg,False
+emg unequal tau,2,drop,26,True,2.6684,drop,False
+emg unequal tau,2,deconvolution,26,True,-0.0088039,fit-emg,False
+emg unequal tau,2,drop,27,True,2.4526,drop,False
+emg unequal tau,2,deconvolution,27,True,-0.019855,fit-emg,False
+emg unequal tau,2,drop,28,True,2.4215,drop,False
+emg unequal tau,2,deconvolution,28,True,-0.021474,fit-emg,False
+emg unequal tau,2,drop,29,True,2.5309,drop,False
+emg unequal tau,2,deconvolution,29,True,0.063157,fit-emg,False
+bi-gaussian tail,1,drop,0,True,81.47,drop,False
+bi-gaussian tail,1,deconvolution,0,True,81.47,drop,True
+bi-gaussian tail,1,drop,1,True,88.745,drop,False
+bi-gaussian tail,1,deconvolution,1,True,88.745,drop,True
+bi-gaussian tail,1,drop,2,True,88.705,drop,False
+bi-gaussian tail,1,deconvolution,2,True,88.705,drop,True
+bi-gaussian tail,1,drop,3,True,88.759,drop,False
+bi-gaussian tail,1,deconvolution,3,True,88.759,drop,True
+bi-gaussian tail,1,drop,4,True,81.504,drop,False
+bi-gaussian tail,1,deconvolution,4,True,81.504,drop,True
+bi-gaussian tail,1,drop,5,True,88.731,drop,False
+bi-gaussian tail,1,deconvolution,5,True,88.731,drop,True
+bi-gaussian tail,1,drop,6,True,88.625,drop,False
+bi-gaussian tail,1,deconvolution,6,True,88.625,drop,True
+bi-gaussian tail,1,drop,7,True,81.471,drop,False
+bi-gaussian tail,1,deconvolution,7,True,81.471,drop,True
+bi-gaussian tail,1,drop,8,True,88.763,drop,False
+bi-gaussian tail,1,deconvolution,8,True,88.763,drop,True
+bi-gaussian tail,1,drop,9,True,88.715,drop,False
+bi-gaussian tail,1,deconvolution,9,True,88.715,drop,True
+bi-gaussian tail,1,drop,10,True,88.698,drop,False
+bi-gaussian tail,1,deconvolution,10,True,88.698,drop,True
+bi-gaussian tail,1,drop,11,True,81.492,drop,False
+bi-gaussian tail,1,deconvolution,11,True,81.492,drop,True
+bi-gaussian tail,1,drop,12,True,88.721,drop,False
+bi-gaussian tail,1,deconvolution,12,True,88.721,drop,True
+bi-gaussian tail,1,drop,13,True,81.515,drop,False
+bi-gaussian tail,1,deconvolution,13,True,81.515,drop,True
+bi-gaussian tail,1,drop,14,True,88.693,drop,False
+bi-gaussian tail,1,deconvolution,14,True,88.693,drop,True
+bi-gaussian tail,1,drop,15,True,88.627,drop,False
+bi-gaussian tail,1,deconvolution,15,True,88.627,drop,True
+bi-gaussian tail,1,drop,16,True,88.758,drop,False
+bi-gaussian tail,1,deconvolution,16,True,88.758,drop,True
+bi-gaussian tail,1,drop,17,True,88.753,drop,False
+bi-gaussian tail,1,deconvolution,17,True,88.753,drop,True
+bi-gaussian tail,1,drop,18,True,81.521,drop,False
+bi-gaussian tail,1,deconvolution,18,True,81.521,drop,True
+bi-gaussian tail,1,drop,19,True,81.505,drop,False
+bi-gaussian tail,1,deconvolution,19,True,81.505,drop,True
+bi-gaussian tail,1,drop,20,True,88.769,drop,False
+bi-gaussian tail,1,deconvolution,20,True,88.769,drop,True
+bi-gaussian tail,1,drop,21,True,81.568,drop,False
+bi-gaussian tail,1,deconvolution,21,True,81.568,drop,True
+bi-gaussian tail,1,drop,22,True,81.557,drop,False
+bi-gaussian tail,1,deconvolution,22,True,81.557,drop,True
+bi-gaussian tail,1,drop,23,True,88.705,drop,False
+bi-gaussian tail,1,deconvolution,23,True,88.705,drop,True
+bi-gaussian tail,1,drop,24,True,88.703,drop,False
+bi-gaussian tail,1,deconvolution,24,True,88.703,drop,True
+bi-gaussian tail,1,drop,25,True,81.503,drop,False
+bi-gaussian tail,1,deconvolution,25,True,81.503,drop,True
+bi-gaussian tail,1,drop,26,True,88.816,drop,False
+bi-gaussian tail,1,deconvolution,26,True,88.816,drop,True
+bi-gaussian tail,1,drop,27,True,88.827,drop,False
+bi-gaussian tail,1,deconvolution,27,True,88.827,drop,True
+bi-gaussian tail,1,drop,28,True,81.46,drop,False
+bi-gaussian tail,1,deconvolution,28,True,81.46,drop,True
+bi-gaussian tail,1,drop,29,True,81.565,drop,False
+bi-gaussian tail,1,deconvolution,29,True,81.565,drop,True
+bi-gaussian tail,1.25,drop,0,True,0.42366,drop,False
+bi-gaussian tail,1.25,deconvolution,0,True,0.42366,drop,True
+bi-gaussian tail,1.25,drop,1,True,0.4718,drop,False
+bi-gaussian tail,1.25,deconvolution,1,True,0.4718,drop,True
+bi-gaussian tail,1.25,drop,2,True,0.38825,drop,False
+bi-gaussian tail,1.25,deconvolution,2,True,0.38825,drop,True
+bi-gaussian tail,1.25,drop,3,True,0.38529,drop,False
+bi-gaussian tail,1.25,deconvolution,3,True,0.38529,drop,True
+bi-gaussian tail,1.25,drop,4,True,0.46541,drop,False
+bi-gaussian tail,1.25,deconvolution,4,True,0.46541,drop,True
+bi-gaussian tail,1.25,drop,5,True,0.40582,drop,False
+bi-gaussian tail,1.25,deconvolution,5,True,0.40582,drop,True
+bi-gaussian tail,1.25,drop,6,True,0.44491,drop,False
+bi-gaussian tail,1.25,deconvolution,6,True,0.44491,drop,True
+bi-gaussian tail,1.25,drop,7,True,0.40459,drop,False
+bi-gaussian tail,1.25,deconvolution,7,True,0.40459,drop,True
+bi-gaussian tail,1.25,drop,8,True,0.39344,drop,False
+bi-gaussian tail,1.25,deconvolution,8,True,0.39344,drop,True
+bi-gaussian tail,1.25,drop,9,True,0.4765,drop,False
+bi-gaussian tail,1.25,deconvolution,9,True,0.4765,drop,True
+bi-gaussian tail,1.25,drop,10,True,0.37222,drop,False
+bi-gaussian tail,1.25,deconvolution,10,True,0.37222,drop,True
+bi-gaussian tail,1.25,drop,11,True,0.34713,drop,False
+bi-gaussian tail,1.25,deconvolution,11,True,0.34713,drop,True
+bi-gaussian tail,1.25,drop,12,True,0.35806,drop,False
+bi-gaussian tail,1.25,deconvolution,12,True,0.35806,drop,True
+bi-gaussian tail,1.25,drop,13,True,0.35787,drop,False
+bi-gaussian tail,1.25,deconvolution,13,True,0.35787,drop,True
+bi-gaussian tail,1.25,drop,14,True,0.4987,drop,False
+bi-gaussian tail,1.25,deconvolution,14,True,0.4987,drop,True
+bi-gaussian tail,1.25,drop,15,True,0.34002,drop,False
+bi-gaussian tail,1.25,deconvolution,15,True,0.34002,drop,True
+bi-gaussian tail,1.25,drop,16,True,0.41349,drop,False
+bi-gaussian tail,1.25,deconvolution,16,True,0.41349,drop,True
+bi-gaussian tail,1.25,drop,17,True,0.45739,drop,False
+bi-gaussian tail,1.25,deconvolution,17,True,0.45739,drop,True
+bi-gaussian tail,1.25,drop,18,True,0.40175,drop,False
+bi-gaussian tail,1.25,deconvolution,18,True,0.40175,drop,True
+bi-gaussian tail,1.25,drop,19,True,0.39599,drop,False
+bi-gaussian tail,1.25,deconvolution,19,True,0.39599,drop,True
+bi-gaussian tail,1.25,drop,20,True,0.41238,drop,False
+bi-gaussian tail,1.25,deconvolution,20,True,0.41238,drop,True
+bi-gaussian tail,1.25,drop,21,True,0.38264,drop,False
+bi-gaussian tail,1.25,deconvolution,21,True,0.38264,drop,True
+bi-gaussian tail,1.25,drop,22,True,0.41301,drop,False
+bi-gaussian tail,1.25,deconvolution,22,True,0.41301,drop,True
+bi-gaussian tail,1.25,drop,23,True,0.46383,drop,False
+bi-gaussian tail,1.25,deconvolution,23,True,0.46383,drop,True
+bi-gaussian tail,1.25,drop,24,True,0.29372,drop,False
+bi-gaussian tail,1.25,deconvolution,24,True,0.29372,drop,True
+bi-gaussian tail,1.25,drop,25,True,0.48359,drop,False
+bi-gaussian tail,1.25,deconvolution,25,True,0.48359,drop,True
+bi-gaussian tail,1.25,drop,26,True,0.36829,drop,False
+bi-gaussian tail,1.25,deconvolution,26,True,0.36829,drop,True
+bi-gaussian tail,1.25,drop,27,True,0.31592,drop,False
+bi-gaussian tail,1.25,deconvolution,27,True,0.31592,drop,True
+bi-gaussian tail,1.25,drop,28,True,0.38632,drop,False
+bi-gaussian tail,1.25,deconvolution,28,True,0.38632,drop,True
+bi-gaussian tail,1.25,drop,29,True,0.45349,drop,False
+bi-gaussian tail,1.25,deconvolution,29,True,0.45349,drop,True
+bi-gaussian tail,1.5,drop,0,True,0.71136,drop,False
+bi-gaussian tail,1.5,deconvolution,0,True,0.71136,drop,True
+bi-gaussian tail,1.5,drop,1,True,0.49348,drop,False
+bi-gaussian tail,1.5,deconvolution,1,True,0.49348,drop,True
+bi-gaussian tail,1.5,drop,2,True,0.76862,drop,False
+bi-gaussian tail,1.5,deconvolution,2,True,0.76862,drop,True
+bi-gaussian tail,1.5,drop,3,True,0.40311,drop,False
+bi-gaussian tail,1.5,deconvolution,3,True,0.40311,drop,True
+bi-gaussian tail,1.5,drop,4,True,0.52399,drop,False
+bi-gaussian tail,1.5,deconvolution,4,True,0.52399,drop,True
+bi-gaussian tail,1.5,drop,5,True,0.54335,drop,False
+bi-gaussian tail,1.5,deconvolution,5,True,0.54335,drop,True
+bi-gaussian tail,1.5,drop,6,True,0.49504,drop,False
+bi-gaussian tail,1.5,deconvolution,6,True,0.49504,drop,True
+bi-gaussian tail,1.5,drop,7,True,0.42154,drop,False
+bi-gaussian tail,1.5,deconvolution,7,True,0.42154,drop,True
+bi-gaussian tail,1.5,drop,8,True,0.48095,drop,False
+bi-gaussian tail,1.5,deconvolution,8,True,0.48095,drop,True
+bi-gaussian tail,1.5,drop,9,True,0.58395,drop,False
+bi-gaussian tail,1.5,deconvolution,9,True,0.58395,drop,True
+bi-gaussian tail,1.5,drop,10,True,0.46285,drop,False
+bi-gaussian tail,1.5,deconvolution,10,True,0.46285,drop,True
+bi-gaussian tail,1.5,drop,11,True,0.39438,drop,False
+bi-gaussian tail,1.5,deconvolution,11,True,0.39438,drop,True
+bi-gaussian tail,1.5,drop,12,True,0.54242,drop,False
+bi-gaussian tail,1.5,deconvolution,12,True,0.54242,drop,True
+bi-gaussian tail,1.5,drop,13,True,0.44711,drop,False
+bi-gaussian tail,1.5,deconvolution,13,True,0.44711,drop,True
+bi-gaussian tail,1.5,drop,14,True,0.16129,drop,False
+bi-gaussian tail,1.5,deconvolution,14,True,0.16129,drop,True
+bi-gaussian tail,1.5,drop,15,True,0.50758,drop,False
+bi-gaussian tail,1.5,deconvolution,15,True,0.50758,drop,True
+bi-gaussian tail,1.5,drop,16,True,0.54639,drop,False
+bi-gaussian tail,1.5,deconvolution,16,True,0.54639,drop,True
+bi-gaussian tail,1.5,drop,17,True,0.48277,drop,False
+bi-gaussian tail,1.5,deconvolution,17,True,0.48277,drop,True
+bi-gaussian tail,1.5,drop,18,True,0.37528,drop,False
+bi-gaussian tail,1.5,deconvolution,18,True,0.37528,drop,True
+bi-gaussian tail,1.5,drop,19,True,0.44257,drop,False
+bi-gaussian tail,1.5,deconvolution,19,True,0.44257,drop,True
+bi-gaussian tail,1.5,drop,20,True,0.50688,drop,False
+bi-gaussian tail,1.5,deconvolution,20,True,0.50688,drop,True
+bi-gaussian tail,1.5,drop,21,True,0.46441,drop,False
+bi-gaussian tail,1.5,deconvolution,21,True,0.46441,drop,True
+bi-gaussian tail,1.5,drop,22,True,0.40584,drop,False
+bi-gaussian tail,1.5,deconvolution,22,True,0.40584,drop,True
+bi-gaussian tail,1.5,drop,23,True,0.47671,drop,False
+bi-gaussian tail,1.5,deconvolution,23,True,0.47671,drop,True
+bi-gaussian tail,1.5,drop,24,True,0.4869,drop,False
+bi-gaussian tail,1.5,deconvolution,24,True,0.4869,drop,True
+bi-gaussian tail,1.5,drop,25,True,0.49489,drop,False
+bi-gaussian tail,1.5,deconvolution,25,True,0.49489,drop,True
+bi-gaussian tail,1.5,drop,26,True,0.72849,drop,False
+bi-gaussian tail,1.5,deconvolution,26,True,0.72849,drop,True
+bi-gaussian tail,1.5,drop,27,True,0.43272,drop,False
+bi-gaussian tail,1.5,deconvolution,27,True,0.43272,drop,True
+bi-gaussian tail,1.5,drop,28,True,0.52538,drop,False
+bi-gaussian tail,1.5,deconvolution,28,True,0.52538,drop,True
+bi-gaussian tail,1.5,drop,29,True,0.65744,drop,False
+bi-gaussian tail,1.5,deconvolution,29,True,0.65744,drop,True
+bi-gaussian tail,2,drop,0,True,-0.051051,baseline,False
+bi-gaussian tail,2,deconvolution,0,True,-0.051051,baseline,False
+bi-gaussian tail,2,drop,1,True,0.034187,baseline,False
+bi-gaussian tail,2,deconvolution,1,True,0.034187,baseline,False
+bi-gaussian tail,2,drop,2,True,-0.14768,baseline,False
+bi-gaussian tail,2,deconvolution,2,True,-0.14768,baseline,False
+bi-gaussian tail,2,drop,3,True,0.041896,baseline,False
+bi-gaussian tail,2,deconvolution,3,True,0.041896,baseline,False
+bi-gaussian tail,2,drop,4,True,0.019506,baseline,False
+bi-gaussian tail,2,deconvolution,4,True,0.019506,baseline,False
+bi-gaussian tail,2,drop,5,True,0.079447,baseline,False
+bi-gaussian tail,2,deconvolution,5,True,0.079447,baseline,False
+bi-gaussian tail,2,drop,6,True,-0.050611,baseline,False
+bi-gaussian tail,2,deconvolution,6,True,-0.050611,baseline,False
+bi-gaussian tail,2,drop,7,True,-0.10779,baseline,False
+bi-gaussian tail,2,deconvolution,7,True,-0.10779,baseline,False
+bi-gaussian tail,2,drop,8,True,0.035742,baseline,False
+bi-gaussian tail,2,deconvolution,8,True,0.035742,baseline,False
+bi-gaussian tail,2,drop,9,True,0.092136,baseline,False
+bi-gaussian tail,2,deconvolution,9,True,0.092136,baseline,False
+bi-gaussian tail,2,drop,10,True,-0.0088799,baseline,False
+bi-gaussian tail,2,deconvolution,10,True,-0.0088799,baseline,False
+bi-gaussian tail,2,drop,11,True,0.12491,baseline,False
+bi-gaussian tail,2,deconvolution,11,True,0.12491,baseline,False
+bi-gaussian tail,2,drop,12,True,0.14311,baseline,False
+bi-gaussian tail,2,deconvolution,12,True,0.14311,baseline,False
+bi-gaussian tail,2,drop,13,True,0.11679,baseline,False
+bi-gaussian tail,2,deconvolution,13,True,0.11679,baseline,False
+bi-gaussian tail,2,drop,14,True,0.091557,baseline,False
+bi-gaussian tail,2,deconvolution,14,True,0.091557,baseline,False
+bi-gaussian tail,2,drop,15,True,0.045496,baseline,False
+bi-gaussian tail,2,deconvolution,15,True,0.045496,baseline,False
+bi-gaussian tail,2,drop,16,True,0.051453,baseline,False
+bi-gaussian tail,2,deconvolution,16,True,0.051453,baseline,False
+bi-gaussian tail,2,drop,17,True,0.068741,baseline,False
+bi-gaussian tail,2,deconvolution,17,True,0.068741,baseline,False
+bi-gaussian tail,2,drop,18,True,-0.088547,baseline,False
+bi-gaussian tail,2,deconvolution,18,True,-0.088547,baseline,False
+bi-gaussian tail,2,drop,19,True,0.12899,baseline,False
+bi-gaussian tail,2,deconvolution,19,True,0.12899,baseline,False
+bi-gaussian tail,2,drop,20,True,0.018828,baseline,False
+bi-gaussian tail,2,deconvolution,20,True,0.018828,baseline,False
+bi-gaussian tail,2,drop,21,True,0.045639,baseline,False
+bi-gaussian tail,2,deconvolution,21,True,0.045639,baseline,False
+bi-gaussian tail,2,drop,22,True,0.051292,baseline,False
+bi-gaussian tail,2,deconvolution,22,True,0.051292,baseline,False
+bi-gaussian tail,2,drop,23,True,-0.012309,baseline,False
+bi-gaussian tail,2,deconvolution,23,True,-0.012309,baseline,False
+bi-gaussian tail,2,drop,24,True,-0.077903,baseline,False
+bi-gaussian tail,2,deconvolution,24,True,-0.077903,baseline,False
+bi-gaussian tail,2,drop,25,True,0.033472,baseline,False
+bi-gaussian tail,2,deconvolution,25,True,0.033472,baseline,False
+bi-gaussian tail,2,drop,26,True,-0.079181,baseline,False
+bi-gaussian tail,2,deconvolution,26,True,-0.079181,baseline,False
+bi-gaussian tail,2,drop,27,True,0.038395,baseline,False
+bi-gaussian tail,2,deconvolution,27,True,0.038395,baseline,False
+bi-gaussian tail,2,drop,28,True,-0.032321,baseline,False
+bi-gaussian tail,2,deconvolution,28,True,-0.032321,baseline,False
+bi-gaussian tail,2,drop,29,True,-0.0035522,baseline,False
+bi-gaussian tail,2,deconvolution,29,True,-0.0035522,baseline,False

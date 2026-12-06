@@ -1,0 +1,64 @@
+
+== A_snr ==
+              n  detected_pct  median_abs_area_err_pct  p95_abs_area_err_pct  false_peaks_per_run
+min_snr snr                                                                                      
+3.0     5    30         100.0                    4.650                11.418                4.300
+        10   30         100.0                    2.328                 5.812                4.133
+        20   30         100.0                    0.967                 2.632                4.033
+        50   30         100.0                    0.301                 1.314                4.533
+        100  30         100.0                    0.312                 0.720                3.100
+10.0    5    30           0.0                      NaN                   NaN                0.000
+        10   30         100.0                    2.328                 5.812                0.000
+        20   30         100.0                    0.967                 2.632                0.000
+        50   30         100.0                    0.301                 1.314                0.000
+        100  30         100.0                    0.312                 0.720                0.000
+
+== B_overlap ==
+                                      n  detected_pct  median_abs_err_pct  median_signed_err_pct  fit_rejected_pct
+shape            rs   method                                                                                      
+bi-gaussian tail 1.00 deconvolution  30         100.0              88.696                 88.696             100.0
+                      drop           30         100.0              88.696                 88.696               0.0
+                 1.25 deconvolution  30         100.0               0.403                  0.403             100.0
+                      drop           30         100.0               0.403                  0.403               0.0
+                 1.50 deconvolution  30         100.0               0.490                  0.490             100.0
+                      drop           30         100.0               0.490                  0.490               0.0
+                 2.00 deconvolution  30         100.0               0.051                  0.035               0.0
+                      drop           30         100.0               0.051                  0.035               0.0
+emg tau=sigma    1.00 deconvolution  30         100.0               0.050                 -0.004               0.0
+                      drop           30         100.0             197.949                197.949               0.0
+                 1.25 deconvolution  30         100.0               0.037                 -0.015               0.0
+                      drop           30         100.0               7.753                  7.753               0.0
+                 1.50 deconvolution  30         100.0               0.048                 -0.046               0.0
+                      drop           30         100.0               6.218                  6.218               0.0
+                 2.00 deconvolution  30         100.0               0.043                 -0.043               0.0
+                      drop           30         100.0               1.521                  1.521               0.0
+emg unequal tau  1.00 deconvolution  30         100.0               0.048                  0.016               0.0
+                      drop           30         100.0             197.567                197.567               0.0
+                 1.25 deconvolution  30         100.0               0.034                 -0.012               0.0
+                      drop           30         100.0              11.048                 11.048               0.0
+                 1.50 deconvolution  30         100.0               0.026                 -0.018               0.0
+                      drop           30         100.0               9.196                  9.196               0.0
+                 2.00 deconvolution  30         100.0               0.029                 -0.004               0.0
+                      drop           30         100.0               2.451                  2.451               0.0
+gaussian         1.00 deconvolution  30         100.0               0.017                  0.007               0.0
+                      drop           30         100.0              15.578                -15.578               0.0
+                 1.25 deconvolution  30         100.0               0.020                  0.003               0.0
+                      drop           30         100.0               2.301                 -2.301               0.0
+                 1.50 deconvolution  30         100.0               0.021                 -0.012               0.0
+                      drop           30         100.0               0.328                 -0.328               0.0
+                 2.00 deconvolution  30         100.0               0.036                  0.000               0.0
+                      drop           30         100.0               0.036                  0.000               0.0
+
+== C_sst ==
+                      n  true_tailing  median_abs_plates_err_pct  median_abs_tailing_err
+tau_over_sigma snr                                                                      
+0.0            798   30         1.000                      0.223                   0.004
+               7979  30         1.000                      0.033                   0.000
+0.5            728   30         1.057                      0.338                   0.005
+               7280  30         1.057                      0.032                   0.001
+1.0            626   30         1.228                      0.184                   0.006
+               6257  30         1.228                      0.024                   0.001
+2.0            475   30         1.648                      0.459                   0.016
+               4753  30         1.648                      0.038                   0.002
+
+total simulated chromatograms: 870
