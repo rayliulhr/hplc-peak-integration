@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 import numpy as np
 import pandas as pd
 
-from .baseline import correct_baseline
+from .baseline import correct_baseline, default_lambda, lambda_for_width, smoothing_width
 from .deconv import GroupFit, deconvolve
 from .drift import DriftResult, rt_drift
 from .io import Chromatogram
@@ -18,6 +18,9 @@ from .suitability import SSTCriteria, peak_shape, percent_rsd, resolution
 @dataclass
 class AnalysisConfig:
     lam: float | None = None  # AsLS smoothness; None = scaled to sampling rate
+    baseline_width: float | None = None  # min; sets lam so the baseline ignores features narrower than this
+    max_peak_to_baseline_width: float = 1.0  # warn if a major peak's w50 exceeds this x baseline width
+    max_cluster_to_baseline_width: float = 10.0  # ... or a cluster of touching peaks spans more than this
     p: float = 0.001  # AsLS asymmetry
     min_snr: float = 10.0  # detection threshold, height / noise SD
     boundary_k: float = 3.0  # integration limit, × noise SD
@@ -42,6 +45,7 @@ class RunResult:
     fits: dict[int, GroupFit]
     main_index: int
     config: AnalysisConfig
+    warnings: list[str] = field(default_factory=list)
 
     @property
     def main(self) -> Peak:
@@ -98,7 +102,11 @@ def _excluded(rt: float, windows) -> bool:
 def analyze(chrom: Chromatogram, config: AnalysisConfig | None = None) -> RunResult:
     cfg = config or AnalysisConfig()
     t, y = chrom.time, chrom.signal
-    base, noise = correct_baseline(t, y, lam=cfg.lam, p=cfg.p)
+    lam = cfg.lam
+    if lam is None and cfg.baseline_width is not None:
+        lam = lambda_for_width(t, cfg.baseline_width)
+    lam_used = default_lambda(t) if lam is None else lam
+    base, noise = correct_baseline(t, y, lam=lam, p=cfg.p)
     yc = y - base
     peaks = detect_peaks(t, yc, noise, min_snr=cfg.min_snr, boundary_k=cfg.boundary_k)
     if cfg.shoulders:
@@ -145,7 +153,20 @@ def analyze(chrom: Chromatogram, config: AnalysisConfig | None = None) -> RunRes
         main = int(np.argmin([abs(p.rt - cfg.main_rt) for p in peaks]))
     else:
         main = int(np.argmax([p.area for p in peaks]))
-    return RunResult(chrom, base, yc, noise, peaks, fits, main, cfg)
+    warnings = []
+    width = smoothing_width(t, lam_used)
+    major = [p for p in peaks if (p.area_pct or 0) >= 1.0]
+    w50 = max([p.shape.get("w50", 0.0) or 0.0 for p in major], default=0.0)
+    span = 0.0
+    for members in groups(peaks).values():
+        span = max(span, t[max(q.end_idx for q in members)] - t[min(q.start_idx for q in members)])
+    if w50 > cfg.max_peak_to_baseline_width * width or span > cfg.max_cluster_to_baseline_width * width:
+        warnings.append(
+            f"baseline too flexible for these peaks (widest w50 {w50:.2f} min, longest cluster "
+            f"{span:.1f} min, baseline width {width:.2f} min): it can rise under the peaks and cut "
+            f"areas. Re-run with baseline_width of about {max(2.5 * w50, span / 5):.1f} min "
+            f"(CLI --baseline-width).")
+    return RunResult(chrom, base, yc, noise, peaks, fits, main, cfg, warnings)
 
 
 @dataclass
@@ -171,6 +192,7 @@ class BatchResult:
                     "resolution_main": s.get("resolution_main"),
                     "sst_pass": s.get("pass"),
                     "noise_sd": r.noise,
+                    "warnings": " | ".join(r.warnings),
                 }
             )
         return pd.DataFrame(rows)

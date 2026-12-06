@@ -1,3 +1,4 @@
+import numpy as np
 import pytest
 
 from hplckit.pipeline import AnalysisConfig, analyze
@@ -36,3 +37,30 @@ def test_reporting_threshold_hides_small_peaks(demo):
     r = analyze(chrom, AnalysisConfig(reporting_threshold=0.5))
     assert all(p.area_pct >= 0.5 for p in r.impurities())
     assert len(r.impurities()) < 4
+
+
+def test_baseline_width_warning_and_fix():
+    import re
+
+    from hplckit.io import Chromatogram
+
+    rng = np.random.default_rng(1)
+    t = np.arange(0, 20, 1 / 120)
+    # crowded SEC-like hump: 11 overlapping species from 4 to 19 min (total area 180)
+    comps = [(40, 4.4, .3), (10, 5.8, .3), (8, 6.6, .25), (15, 8.2, .35), (35, 8.9, .5), (25, 10.3, .45),
+             (28, 11.1, .6), (8, 13.7, .5), (6, 15.4, .6), (2, 17.6, .3), (3, 18.7, .5)]
+    y = sum(a / (s * np.sqrt(2 * np.pi)) * np.exp(-0.5 * ((t - m) / s) ** 2) for a, m, s in comps)
+    chrom = Chromatogram(t, y + 0.2 + rng.normal(0, 0.005, t.size), name="hump")
+    total = sum(c[0] for c in comps)
+    r = analyze(chrom)
+    assert r.warnings and "baseline_width" in r.warnings[0]
+    assert sum(p.area for p in r.peaks) < 0.96 * total  # default baseline rides up inside the hump
+    bw = float(re.search(r"about ([\d.]+) min", r.warnings[0]).group(1))
+    r2 = analyze(chrom, AnalysisConfig(baseline_width=bw))
+    assert not r2.warnings
+    assert sum(p.area for p in r2.peaks) == pytest.approx(total, rel=0.02)
+
+
+def test_no_baseline_warning_on_sharp_peaks(demo):
+    chrom, _, _ = demo
+    assert analyze(chrom).warnings == []

@@ -33,6 +33,24 @@ def default_lambda(time: np.ndarray) -> float:
     return 1e8 * (ppm / 300.0) ** 4
 
 
+def lambda_for_width(time: np.ndarray, width_min: float) -> float:
+    """Smoothness whose characteristic length is ``width_min`` minutes.
+
+    The Whittaker/AsLS smoother follows features longer than about lam**(1/4)
+    points, so lam = (width in points)**4. The default (``default_lambda``)
+    corresponds to about 0.33 min, suited to HPLC peaks a few seconds wide;
+    broad features such as SEC humps need several minutes.
+    """
+    ppm = 1.0 / float(np.median(np.diff(time)))
+    return float((width_min * ppm) ** 4)
+
+
+def smoothing_width(time: np.ndarray, lam: float) -> float:
+    """Inverse of ``lambda_for_width``: characteristic length of ``lam`` in minutes."""
+    ppm = 1.0 / float(np.median(np.diff(time)))
+    return float(lam ** 0.25 / ppm)
+
+
 def asls(y: np.ndarray, lam: float = 1e8, p: float = 0.001, niter: int = 10) -> np.ndarray:
     """Asymmetric least squares baseline (Eilers & Boelens 2005)."""
     y = np.asarray(y, float)
