@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/rayliulhr/hplc-peak-integration/actions/workflows/tests.yml/badge.svg)](https://github.com/rayliulhr/hplc-peak-integration/actions/workflows/tests.yml)
 
-**[Try the interactive demo on Hugging Face](https://huggingface.co/spaces/rayliulhr/assay-signal-lab?project=hplc-peak-integration).** Move two simulated peaks closer together and see when they merge.
+**[Try the interactive demo on Hugging Face](https://huggingface.co/spaces/rayliulhr/assay-signal-lab?project=hplc-peak-integration).** Move two simulated peaks closer together and see when they merge. [Project on my website](https://hongruiliu.org/code.html#chromatography)
 
 `hplckit` is a small, tested Python library and command-line tool that turns HPLC chromatogram CSV exports into peak tables, purity values, system-suitability checks and a batch report (HTML and PDF).
 
